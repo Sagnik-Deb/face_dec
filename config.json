@@ -1,0 +1,6 @@
+{
+  "lbph_threshold": 52,
+  "alarm_cooldown": 10,
+  "unknown_threshold": 5,
+  "camera_index": 0
+}
